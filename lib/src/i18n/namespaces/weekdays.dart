@@ -26,4 +26,46 @@ mixin LayrzUiI18nWeekdaysMixin on LayrzUiL10n {
 
   @override
   String get dateSunday => i18n.t('dateTime.sunday');
+
+  @override
+  String get weekdayAbbreviatedMonday => i18n.t('dateTime.short.monday');
+
+  @override
+  String get weekdayAbbreviatedTuesday => i18n.t('dateTime.short.tuesday');
+
+  @override
+  String get weekdayAbbreviatedWednesday => i18n.t('dateTime.short.wednesday');
+
+  @override
+  String get weekdayAbbreviatedThursday => i18n.t('dateTime.short.thursday');
+
+  @override
+  String get weekdayAbbreviatedFriday => i18n.t('dateTime.short.friday');
+
+  @override
+  String get weekdayAbbreviatedSaturday => i18n.t('dateTime.short.saturday');
+
+  @override
+  String get weekdayAbbreviatedSunday => i18n.t('dateTime.short.sunday');
+
+  @override
+  String get weekdayInitialMonday => i18n.t('dateTime.initial.monday');
+
+  @override
+  String get weekdayInitialTuesday => i18n.t('dateTime.initial.tuesday');
+
+  @override
+  String get weekdayInitialWednesday => i18n.t('dateTime.initial.wednesday');
+
+  @override
+  String get weekdayInitialThursday => i18n.t('dateTime.initial.thursday');
+
+  @override
+  String get weekdayInitialFriday => i18n.t('dateTime.initial.friday');
+
+  @override
+  String get weekdayInitialSaturday => i18n.t('dateTime.initial.saturday');
+
+  @override
+  String get weekdayInitialSunday => i18n.t('dateTime.initial.sunday');
 }
