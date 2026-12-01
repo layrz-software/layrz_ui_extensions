@@ -33,4 +33,35 @@ mixin LayrzUiI18nDateTimePickersMixin on LayrzUiL10n {
 
   @override
   String get monthPickerNext => i18n.t('monthPicker.next');
+
+  @override
+  String get timePickerSeconds => i18n.t('duration.field.second');
+
+  @override
+  String get dateTimePickerWeekNumberLabel =>
+      i18n.t('dateTimePickers.weekNumber');
+
+  @override
+  String get timePickerHourShortSingular =>
+      i18n.t('duration.unit.hour.short.singular');
+
+  @override
+  String get timePickerHourShortPlural =>
+      i18n.t('duration.unit.hour.short.plural');
+
+  @override
+  String get timePickerMinuteShortSingular =>
+      i18n.t('duration.unit.minute.short.singular');
+
+  @override
+  String get timePickerMinuteShortPlural =>
+      i18n.t('duration.unit.minute.short.plural');
+
+  @override
+  String get timePickerSecondShortSingular =>
+      i18n.t('duration.unit.second.short.singular');
+
+  @override
+  String get timePickerSecondShortPlural =>
+      i18n.t('duration.unit.second.short.plural');
 }

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1
+
+- Wired the missing picker i18n namespaces into `LayrzUiI18n`: combobox, inputs, selection, sheets, steppers, months and pickers. Month names and abbreviations, weekday abbreviations and initials, the picker labels (today, selected, range reset, range interior, disabled, month-range count) and the time-picker unit labels now come from the backend engine instead of the English defaults.
+
 ## 1.3.0
 
 - Added the Connection i18n namespace (`LayrzUiI18nConnectionMixin`), routing `LayrzConnectionIndicator`'s state-label, appended-timestamp and time-ago strings to the backend engine (`connection.state.*`, `connection.stateWithTimeAgo`, `connection.timeAgo.*`). Fixes the indicator rendering untranslated labels under the i18n adapter.
