@@ -13,13 +13,20 @@ import 'namespaces/editor.dart';
 import 'namespaces/files.dart';
 import 'namespaces/helpers.dart';
 import 'namespaces/map.dart';
+import 'namespaces/months.dart';
 import 'namespaces/notifications.dart';
 import 'namespaces/password.dart';
+import 'namespaces/pickers.dart';
 import 'namespaces/required_fields.dart';
 import 'namespaces/select.dart';
 import 'namespaces/table.dart';
 import 'namespaces/taskbar.dart';
 import 'namespaces/weekdays.dart';
+import 'namespaces/combobox.dart';
+import 'namespaces/inputs.dart';
+import 'namespaces/selection.dart';
+import 'namespaces/sheets.dart';
+import 'namespaces/steppers.dart';
 
 /// Adapter that implements [LayrzUiL10n] by delegating to a [LayrzI18n] engine.
 ///
@@ -55,7 +62,14 @@ class LayrzUiI18n extends LayrzUiL10n
         LayrzUiI18nSelectMixin,
         LayrzUiI18nTableMixin,
         LayrzUiI18nTaskbarMixin,
-        LayrzUiI18nWeekdaysMixin {
+        LayrzUiI18nWeekdaysMixin,
+        LayrzUiI18nComboboxMixin,
+        LayrzUiI18nInputsMixin,
+        LayrzUiI18nSelectionMixin,
+        LayrzUiI18nSheetsMixin,
+        LayrzUiI18nSteppersMixin,
+        LayrzUiI18nMonthsMixin,
+        LayrzUiI18nPickersMixin {
   /// Creates an adapter over the given i18n engine.
   ///
   /// Arguments:
